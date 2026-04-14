@@ -1,0 +1,367 @@
+:root {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #f5f7ff;
+  background-color: #070b14;
+  line-height: 1.5;
+  font-weight: 400;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at top, rgba(0, 255, 255, 0.12), transparent 35%),
+    radial-gradient(circle at bottom, rgba(255, 0, 255, 0.1), transparent 35%),
+    #070b14;
+  color: #f5f7ff;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.page {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 48px 20px 64px;
+}
+
+.hero {
+  text-align: center;
+  padding: 48px 20px;
+  border: 1px solid rgba(0, 255, 255, 0.35);
+  border-radius: 18px;
+  background: rgba(10, 16, 30, 0.85);
+  box-shadow: 0 0 24px rgba(0, 255, 255, 0.12);
+}
+
+.eyebrow {
+  font-size: 0.95rem;
+  letter-spacing: 0.18rem;
+  text-transform: uppercase;
+  color: #00f7ff;
+  margin-bottom: 12px;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  color: #ff4fd8;
+  margin-bottom: 12px;
+}
+
+.contactEmail {
+  font-size: 1.05rem;
+  color: #d8e3ff;
+}
+
+.projects {
+  margin-top: 36px;
+  display: grid;
+  gap: 24px;
+}
+
+.projectCard {
+  padding: 28px 24px;
+  border: 1px solid rgba(255, 79, 216, 0.35);
+  border-radius: 16px;
+  background: rgba(12, 18, 32, 0.88);
+  box-shadow: 0 0 18px rgba(255, 79, 216, 0.08);
+}
+
+.projectCard h2 {
+  font-size: 1.35rem;
+  color: #00f7ff;
+}
+
+.featuredProject {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid rgba(0, 247, 255, 0.35);
+  background:
+    linear-gradient(180deg, rgba(0, 247, 255, 0.04), rgba(255, 79, 216, 0.04)),
+    rgba(12, 18, 32, 0.95);
+  box-shadow:
+    0 0 26px rgba(0, 247, 255, 0.08),
+    0 0 26px rgba(255, 79, 216, 0.08);
+}
+
+.featuredProject::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+  background-size: 22px 22px;
+  pointer-events: none;
+  opacity: 0.4;
+}
+
+.featuredProject > * {
+  position: relative;
+  z-index: 1;
+}
+
+.sectionTag {
+  display: inline-block;
+  margin-bottom: 14px;
+  padding: 6px 12px;
+  border: 1px solid rgba(255, 79, 216, 0.45);
+  border-radius: 999px;
+  color: #ff4fd8;
+  font-size: 0.8rem;
+  letter-spacing: 0.08rem;
+  text-transform: uppercase;
+  background: rgba(255, 79, 216, 0.08);
+}
+
+.projectIntro {
+  max-width: 800px;
+  margin-top: 14px;
+  color: #d7e4ff;
+}
+
+.contributionPanel {
+  margin-top: 28px;
+  display: grid;
+  gap: 28px;
+}
+
+.contributionHeader {
+  padding: 20px;
+  border-left: 4px solid #00f7ff;
+  background: rgba(6, 11, 24, 0.75);
+  border-radius: 14px;
+}
+
+.panelLabel {
+  color: #ff4fd8;
+  text-transform: uppercase;
+  letter-spacing: 0.12rem;
+  font-size: 0.8rem;
+  margin-bottom: 6px;
+}
+
+.contributionHeader h3 {
+  font-size: 2rem;
+  color: #f5f7ff;
+}
+
+.contributionBlock {
+  padding: 22px;
+  border: 1px solid rgba(0, 247, 255, 0.2);
+  border-radius: 16px;
+  background: rgba(7, 12, 24, 0.88);
+}
+
+.contributionTitleRow {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 16px;
+}
+
+.contributionNumber {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, rgba(0, 247, 255, 0.2), rgba(255, 79, 216, 0.2));
+  border: 1px solid rgba(0, 247, 255, 0.35);
+  color: #00f7ff;
+  font-weight: 700;
+}
+
+.contributionBlock h4 {
+  font-size: 1.4rem;
+  color: #ff4fd8;
+}
+
+.contributionText {
+  color: #d7e4ff;
+  margin-bottom: 14px;
+  max-width: 900px;
+}
+
+.designHeroGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+  margin-top: 18px;
+}
+
+.project2DesignGrid .designImageCard:nth-child(3) {
+  grid-column: 1 / -1;
+}
+
+.project2DesignGrid .designImageCard:nth-child(3) .designImage {
+  max-height: none;
+}
+
+.designImageCard {
+  min-height: 220px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+  border-radius: 16px;
+  border: 1px solid rgba(255, 79, 216, 0.35);
+  background:
+    linear-gradient(135deg, rgba(255, 79, 216, 0.08), rgba(0, 247, 255, 0.08)),
+    rgba(9, 14, 28, 0.95);
+  box-shadow: 0 0 18px rgba(255, 79, 216, 0.08);
+  overflow: hidden;
+}
+.designImage {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+  max-height: 200px;
+}
+
+
+.designFooterNote {
+  margin-top: 16px;
+  padding-top: 14px;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  font-size: 0.95rem;
+  color: #9fb3d9;
+  font-style: italic;
+}
+
+.featureStack {
+  display: grid;
+  gap: 18px;
+  margin-top: 18px;
+}
+
+.featureCard {
+  padding: 20px;
+  border-radius: 16px;
+  border: 1px solid rgba(255, 79, 216, 0.22);
+  background: rgba(10, 15, 28, 0.92);
+}
+
+.featureCardTop {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.featureIndex {
+  width: 34px;
+  height: 34px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 999px;
+  border: 1px solid rgba(0, 247, 255, 0.45);
+  color: #00f7ff;
+  font-weight: 700;
+}
+
+.featureCard h5 {
+  font-size: 1.1rem;
+  color: #f5f7ff;
+}
+
+.featureImageCard {
+  min-height: 220px;
+  margin-bottom: 14px;
+  padding: 10px;
+  border-radius: 14px;
+  border: 1px solid rgba(0, 247, 255, 0.28);
+  background:
+    linear-gradient(135deg, rgba(0, 247, 255, 0.06), rgba(255, 79, 216, 0.06)),
+    rgba(7, 12, 24, 0.92);
+  overflow: hidden;
+}
+
+.featureImage {
+  width: 100%;
+  height: 100%;
+  max-height: 520px;
+  object-fit: contain;
+  background: #0a0f1c;
+  border-radius: 10px;
+  display: block;
+}
+
+.featureDescription {
+  color: #d7e4ff;
+}
+
+.featureCard .featureImageCard + .featureImageCard {
+  margin-top: 14px;
+}
+
+.modelViewersContainer {
+  display: grid;
+  gap: 24px;
+  margin-top: 24px;
+}
+
+.modelViewerWrapper {
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 79, 216, 0.22);
+  background: rgba(10, 15, 28, 0.92);
+  padding: 14px;
+}
+
+.model3dContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.model3dCanvas {
+  width: 100%;
+  height: 400px;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #f0f0f0;
+}
+
+.model3dLabel {
+  text-align: center;
+  color: #ff4fd8;
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+@media (max-width: 768px) {
+  .designHeroGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .contributionHeader h3 {
+    font-size: 1.6rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .hero h1 {
+    font-size: 2.2rem;
+  }
+
+  .projectCard h2 {
+    font-size: 1.15rem;
+  }
+
+  .featuredProject,
+  .projectCard,
+  .contributionBlock {
+    padding: 20px;
+  }
+}
